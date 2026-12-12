@@ -1,6 +1,6 @@
 {
     "name": "maarheeze/calendar-date",
-    "description": "a timezone-agnostic calendar date value object",
+    "description": "timezone-agnostic value objects for calendar dates and periods of them",
     "type": "library",
     "license": "MIT",
     "config": {

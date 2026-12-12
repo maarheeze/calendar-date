@@ -1,6 +1,6 @@
 # maarheeze/calendar-date
 
-A timezone-agnostic calendar date value object for PHP. No time component, no timezone concerns.
+Timezone-agnostic value objects for PHP: a calendar date, and a period of calendar dates. No time component, no timezone concerns.
 
 ## Installation
 
@@ -51,6 +51,20 @@ $date->isToday();
 $date->isPast();
 $date->isFuture();
 ```
+
+### CalendarPeriod
+
+A first and a last calendar day, both inclusive.
+
+```php
+$period = new CalendarPeriod(CalendarDate::parse('2000-01-01'), CalendarDate::parse('2000-01-31'));
+
+$period->startsOn;
+$period->endsOn;
+```
+
+A period of one day, where both dates are the same, is valid. A period that ends before it starts throws a
+`CalendarPeriodException`.
 
 ## License
 
