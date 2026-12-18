@@ -97,6 +97,13 @@ class CalendarDateTest extends TestCase
         $this->assertEquals('1997-01-01', $calendarDate->subYears(3)->format('Y-m-d'));
     }
 
+    public function testFirstDayOfMonth(): void
+    {
+        $calendarDate = CalendarDate::createFromFormat('Y-m-d', '2000-02-29');
+
+        $this->assertEquals('2000-02-01', $calendarDate->firstDayOfMonth()->format('Y-m-d'));
+    }
+
     public function testEqualDates(): void
     {
         $time = $this->randomDate();

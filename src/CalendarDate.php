@@ -150,6 +150,11 @@ class CalendarDate implements Stringable
         return $this->modify(sprintf('-%d years', $value));
     }
 
+    public function firstDayOfMonth(): self
+    {
+        return $this->modify('first day of this month');
+    }
+
     private function modify(string $modifier): self
     {
         try {

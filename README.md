@@ -37,6 +37,7 @@ $date->addMonths(1);
 $date->subMonths(1);
 $date->addYears(1);
 $date->subYears(1);
+$date->firstDayOfMonth();
 ```
 
 All arithmetic methods return a new `CalendarDate` instance.
